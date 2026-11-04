@@ -4,6 +4,12 @@ A reproducible SQL + Python learning project about repeat purchasing, revenue co
 
 **Synthetic data only. AI-assisted implementation.** Generated for this portfolio exercise; no real client results, copied project code or externally sourced data. Review and extend the code before claiming proficiency. All reported numbers come from running this implementation.
 
+## Case study
+
+**Refund value and refund rate tell different stories.** SKU000 had the highest simulated refund value ($74,827) at a 6.0% unit refund rate. SKU010 had a higher rate (7.2%) but about $11,811 in refunds. The two measures help distinguish financial exposure from product-level return frequency.
+
+[Read the analysis and limitations](reports/CASE_STUDY.md). Reproduce with `python case_study.py`.
+
 ![Revenue concentration](reports/sales_concentration.svg)
 
 ## Quick start
@@ -56,6 +62,3 @@ Pareto concentration uses **gross** sales to avoid misleading cumulative shares 
 
 Customer/product demand weights and holiday seasonality are programmed assumptions. Observed patterns describe this simulator, not real markets. No tax, shipping, discounts, product cost or stockouts. Returns after December 2025 are unobserved. Earlier customers have more opportunity to repeat; do not confuse the overall repeat share with cohort retention. Revenue is not profit and no causal improvement is demonstrated.
 
-## Portfolio use
-
-Keep the synthetic-data and AI-assistance disclosures. Add your own tested extension and document what you understood and changed. After completing that work, describe analysis of simulated orders and your actual methods; do not claim real customers, revenue generated, inventory savings or retention uplift.
