@@ -1,5 +1,7 @@
 # Retail Customer Analytics
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_RetailIQ-5965B0?style=for-the-badge)](https://vivekiitb2708.github.io/retail-customer-analytics/web/)
+
 [![Python Tests](https://github.com/vivekiitb2708/retail-customer-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/retail-customer-analytics/actions/workflows/tests.yml)
 
 A reproducible SQL + Python learning project about repeat purchasing, revenue concentration and returns.
@@ -69,3 +71,13 @@ Customer/product demand weights and holiday seasonality are programmed assumptio
 ## Continuous integration
 
 GitHub Actions is configured to run the unit tests on Windows and Ubuntu using Python 3.12. See the status badge above for the latest run. Synthetic data and tests do not establish production performance.
+
+## RetailIQ — interactive browser studio
+
+Monthly gross/net/refund analytics, year filters, CSV export and product concentration explorer based on the existing synthetic SQL report. Repeat-customer share covers the full window, not the selected year. Revenue is not profit.
+
+The responsive website includes animated graphics, charts or evaluation bars, hover transitions and reduced-motion support. It is an AI-assisted educational implementation; no backend or API keys are required.
+
+From the repository root, run `python -m http.server 8001 --bind 127.0.0.1` and open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/). Enable GitHub Pages from main / (root) in Settings → Pages to publish the live demo.
+
+Run `node web/test.js` with Node.js 22 and Python installed. CI checks the original Python tests and the browser logic on Windows and Ubuntu. This is logic-level verification, not full browser interaction testing.
