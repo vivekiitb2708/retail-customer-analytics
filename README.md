@@ -1,5 +1,7 @@
 # Retail Customer Analytics
 
+[![Python Tests](https://github.com/vivekiitb2708/retail-customer-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/retail-customer-analytics/actions/workflows/tests.yml)
+
 A reproducible SQL + Python learning project about repeat purchasing, revenue concentration and returns.
 
 **Synthetic data only. AI-assisted implementation.** Generated for this portfolio exercise; no real client results, copied project code or externally sourced data. Review and extend the code before claiming proficiency. All reported numbers come from running this implementation.
@@ -62,3 +64,8 @@ Pareto concentration uses **gross** sales to avoid misleading cumulative shares 
 
 Customer/product demand weights and holiday seasonality are programmed assumptions. Observed patterns describe this simulator, not real markets. No tax, shipping, discounts, product cost or stockouts. Returns after December 2025 are unobserved. Earlier customers have more opportunity to repeat; do not confuse the overall repeat share with cohort retention. Revenue is not profit and no causal improvement is demonstrated.
 
+
+
+## Continuous integration
+
+GitHub Actions is configured to run the unit tests on Windows and Ubuntu using Python 3.12. See the status badge above for the latest run. Synthetic data and tests do not establish production performance.
